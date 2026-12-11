@@ -1,0 +1,24 @@
+{
+  "user_id": 5555,
+  "username": "user5555",
+  "password": "Password5555",
+  "account_status": "active",
+  "currency": "CAD",
+  "bank_accounts": [
+    {
+      "bank_account_id": 23456,
+      "account_type": "chequing",
+      "currency": "CAD"
+    },
+    {
+      "bank_account_id": 65432,
+      "account_type": "savings",
+      "currency": "CAD"
+    },
+    {
+      "bank_account_id": 55555,
+      "account_type": "savings",
+      "currency": "CAD"
+    }
+  ]
+}

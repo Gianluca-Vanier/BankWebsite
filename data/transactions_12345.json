@@ -1,0 +1,465 @@
+{
+  "user_id": 4444,
+  "bank_account_id": 12345,
+  "currency": "CAD",
+  "opening_balance": 5000.00,
+  "transactions": [
+    {
+      "transaction_id": "TXN2026",
+      "transaction_date": "2026-10-01",
+      "transaction_type": "deposit",
+      "description": "Monthly salary deposit",
+      "amount": 3200.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2027",
+      "transaction_date": "2026-10-01",
+      "transaction_type": "withdrawal",
+      "description": "Rent payment",
+      "amount": 1450.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2028",
+      "transaction_date": "2026-10-02",
+      "transaction_type": "withdrawal",
+      "description": "Grocery shopping",
+      "amount": 125.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2029",
+      "transaction_date": "2026-10-03",
+      "transaction_type": "withdrawal",
+      "description": "Gas station payment",
+      "amount": 70.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2030",
+      "transaction_date": "2026-10-04",
+      "transaction_type": "deposit",
+      "description": "Freelance payment",
+      "amount": 450.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2031",
+      "transaction_date": "2026-10-05",
+      "transaction_type": "withdrawal",
+      "description": "Electricity bill",
+      "amount": 115.75,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2032",
+      "transaction_date": "2026-10-06",
+      "transaction_type": "withdrawal",
+      "description": "Restaurant payment",
+      "amount": 62.40,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2033",
+      "transaction_date": "2026-10-07",
+      "transaction_type": "withdrawal",
+      "description": "Internet bill",
+      "amount": 79.99,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2034",
+      "transaction_date": "2026-10-08",
+      "transaction_type": "deposit",
+      "description": "Bank transfer received",
+      "amount": 300.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2035",
+      "transaction_date": "2026-10-09",
+      "transaction_type": "withdrawal",
+      "description": "Pharmacy purchase",
+      "amount": 45.25,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2036",
+      "transaction_date": "2026-10-10",
+      "transaction_type": "withdrawal",
+      "description": "Clothing purchase",
+      "amount": 189.90,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2037",
+      "transaction_date": "2026-10-11",
+      "transaction_type": "deposit",
+      "description": "Cash deposit",
+      "amount": 200.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2038",
+      "transaction_date": "2026-10-12",
+      "transaction_type": "withdrawal",
+      "description": "Mobile phone bill",
+      "amount": 85.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2039",
+      "transaction_date": "2026-10-13",
+      "transaction_type": "withdrawal",
+      "description": "Public transportation",
+      "amount": 35.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2040",
+      "transaction_date": "2026-10-14",
+      "transaction_type": "deposit",
+      "description": "Refund received",
+      "amount": 75.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2041",
+      "transaction_date": "2026-10-15",
+      "transaction_type": "withdrawal",
+      "description": "Car insurance payment",
+      "amount": 145.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2042",
+      "transaction_date": "2026-10-16",
+      "transaction_type": "withdrawal",
+      "description": "Online shopping",
+      "amount": 112.80,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2043",
+      "transaction_date": "2026-10-17",
+      "transaction_type": "deposit",
+      "description": "Investment dividend",
+      "amount": 125.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2044",
+      "transaction_date": "2026-10-18",
+      "transaction_type": "withdrawal",
+      "description": "Water bill payment",
+      "amount": 55.25,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2045",
+      "transaction_date": "2026-10-19",
+      "transaction_type": "withdrawal",
+      "description": "Grocery shopping",
+      "amount": 98.40,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2046",
+      "transaction_date": "2026-10-20",
+      "transaction_type": "deposit",
+      "description": "Personal transfer received",
+      "amount": 250.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2047",
+      "transaction_date": "2026-10-21",
+      "transaction_type": "withdrawal",
+      "description": "Restaurant payment",
+      "amount": 72.80,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2048",
+      "transaction_date": "2026-10-22",
+      "transaction_type": "withdrawal",
+      "description": "Entertainment expenses",
+      "amount": 89.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2049",
+      "transaction_date": "2026-10-23",
+      "transaction_type": "deposit",
+      "description": "Side business income",
+      "amount": 600.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2050",
+      "transaction_date": "2026-10-24",
+      "transaction_type": "withdrawal",
+      "description": "Home supplies",
+      "amount": 134.25,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2051",
+      "transaction_date": "2026-10-25",
+      "transaction_type": "withdrawal",
+      "description": "Car maintenance",
+      "amount": 225.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2052",
+      "transaction_date": "2026-10-26",
+      "transaction_type": "deposit",
+      "description": "Cash deposit",
+      "amount": 350.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2053",
+      "transaction_date": "2026-10-27",
+      "transaction_type": "withdrawal",
+      "description": "Subscription payments",
+      "amount": 49.99,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2054",
+      "transaction_date": "2026-10-28",
+      "transaction_type": "withdrawal",
+      "description": "Medical expenses",
+      "amount": 85.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2055",
+      "transaction_date": "2026-10-29",
+      "transaction_type": "deposit",
+      "description": "Additional income",
+      "amount": 500.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2056",
+      "transaction_date": "2026-10-30",
+      "transaction_type": "withdrawal",
+      "description": "Household expenses",
+      "amount": 175.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2057",
+      "transaction_date": "2026-10-31",
+      "transaction_type": "withdrawal",
+      "description": "Dining and entertainment",
+      "amount": 65.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2001",
+      "transaction_date": "2026-11-01",
+      "transaction_type": "deposit",
+      "description": "Monthly salary deposit",
+      "amount": 3200.00,
+      "currency": "CAD",
+      "account_balance": 8200.00
+    },
+    {
+      "transaction_id": "TXN2002",
+      "transaction_date": "2026-11-02",
+      "transaction_type": "withdrawal",
+      "description": "Grocery shopping",
+      "amount": 145.75,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2003",
+      "transaction_date": "2026-11-03",
+      "transaction_type": "withdrawal",
+      "description": "Gas station payment",
+      "amount": 65.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2004",
+      "transaction_date": "2026-11-04",
+      "transaction_type": "withdrawal",
+      "description": "Restaurant payment",
+      "amount": 48.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2005",
+      "transaction_date": "2026-11-05",
+      "transaction_type": "deposit",
+      "description": "Freelance income",
+      "amount": 750.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2006",
+      "transaction_date": "2026-11-06",
+      "transaction_type": "withdrawal",
+      "description": "Electricity bill",
+      "amount": 112.35,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2007",
+      "transaction_date": "2026-11-07",
+      "transaction_type": "withdrawal",
+      "description": "Internet bill",
+      "amount": 79.99,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2008",
+      "transaction_date": "2026-11-08",
+      "transaction_type": "withdrawal",
+      "description": "Online shopping",
+      "amount": 125.49,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2009",
+      "transaction_date": "2026-11-09",
+      "transaction_type": "deposit",
+      "description": "Bank transfer received",
+      "amount": 400.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2010",
+      "transaction_date": "2026-11-10",
+      "transaction_type": "withdrawal",
+      "description": "Mobile phone bill",
+      "amount": 85.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2011",
+      "transaction_date": "2026-11-11",
+      "transaction_type": "withdrawal",
+      "description": "Public transportation",
+      "amount": 32.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2012",
+      "transaction_date": "2026-11-12",
+      "transaction_type": "deposit",
+      "description": "Refund received",
+      "amount": 59.99,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2013",
+      "transaction_date": "2026-11-13",
+      "transaction_type": "withdrawal",
+      "description": "Pharmacy purchase",
+      "amount": 42.75,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2014",
+      "transaction_date": "2026-11-14",
+      "transaction_type": "withdrawal",
+      "description": "Clothing purchase",
+      "amount": 189.90,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2015",
+      "transaction_date": "2026-11-15",
+      "transaction_type": "deposit",
+      "description": "Investment dividend",
+      "amount": 125.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2016",
+      "transaction_date": "2026-11-16",
+      "transaction_type": "withdrawal",
+      "description": "Water bill payment",
+      "amount": 55.25,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2017",
+      "transaction_date": "2026-11-17",
+      "transaction_type": "withdrawal",
+      "description": "Grocery shopping",
+      "amount": 98.40,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2018",
+      "transaction_date": "2026-11-18",
+      "transaction_type": "deposit",
+      "description": "Personal transfer received",
+      "amount": 250.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2019",
+      "transaction_date": "2026-11-19",
+      "transaction_type": "withdrawal",
+      "description": "Restaurant payment",
+      "amount": 72.80,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2020",
+      "transaction_date": "2026-11-20",
+      "transaction_type": "withdrawal",
+      "description": "Car insurance payment",
+      "amount": 145.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2021",
+      "transaction_date": "2026-11-21",
+      "transaction_type": "deposit",
+      "description": "Side business income",
+      "amount": 600.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2022",
+      "transaction_date": "2026-11-22",
+      "transaction_type": "withdrawal",
+      "description": "Entertainment expenses",
+      "amount": 89.50,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2023",
+      "transaction_date": "2026-11-23",
+      "transaction_type": "withdrawal",
+      "description": "Home supplies",
+      "amount": 134.25,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2024",
+      "transaction_date": "2026-11-24",
+      "transaction_type": "deposit",
+      "description": "Cash deposit",
+      "amount": 300.00,
+      "currency": "CAD"
+    },
+    {
+      "transaction_id": "TXN2025",
+      "transaction_date": "2026-11-25",
+      "transaction_type": "withdrawal",
+      "description": "Monthly subscription payments",
+      "amount": 49.99,
+      "currency": "CAD"
+    }
+  ]
+}

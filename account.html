@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Account Details | Bank Bank</title>
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+		<script src="js/common.js" defer></script><script src="js/account.js" defer></script>
+	</head>
+	<body class="app-page">
+		<header class="topbar app-topbar">
+			<a class="brand" href="profile.html">Bank Bank</a>
+			<nav>
+				<a class="active" href="profile.html">Personal</a>
+				<a href="#">Business</a>
+				<a href="#">Wealth</a>
+			</nav>
+			<div class="user-menu">
+				<span id="headerUsername">Account</span>
+				<button id="logoutButton" class="text-button">Sign Out</button>
+			</div>
+		</header>
+		<div class="app-layout">
+			<aside class="sidebar">
+				<a class="side-link selected" href="profile.html">My Accounts</a>
+				<a class="side-link" href="transfer.html">Transfers</a>
+				<a class="side-link" href="#">Bill Payments</a>
+				<a class="side-link" href="#">Profile & Settings</a>
+			</aside>
+			<main class="content-area">
+				<a class="back-link" href="profile.html">Back to Profile</a>
+				<section class="account-summary panel">
+					<div>
+						<p class="eyebrow">ACCOUNT DETAILS</p>
+						<h1 id="accountTypeHeading">Loading account...</h1>
+						<p class="account-number">Account ID: <strong id="accountIdText">—</strong></p>
+					</div>
+					<div class="balance-block">
+						<span>Current balance</span>
+						<strong id="currentBalance">—</strong>
+					</div>
+				</section>
+				<div class="transaction-heading">
+					<div>
+						<p class="eyebrow">ACCOUNT ACTIVITY</p>
+						<h2>Transactions</h2>
+					</div>
+					<a id="transferLink" class="primary-button link-button" href="transfer.html">Transfer from this account</a>
+				</div>
+				<section class="panel history-panel">
+					<form id="dateFilterForm" class="filter-bar">
+						<div>
+							<label for="startDate">Start date</label>
+							<input type="date" id="startDate">
+						</div>
+						<div>
+							<label for="endDate">End date</label>
+							<input type="date" id="endDate">
+						</div>
+						<button class="primary-button" type="submit">Apply filter</button>
+						<button class="secondary-button" type="button" id="clearFilter">Clear</button>
+					</form>
+					<p id="filterMessage" class="form-message" role="alert"></p>
+					<div class="table-scroll">
+						<table class="transaction-table">
+							<thead>
+								<tr>
+									<th>Date</th>
+									<th>Description</th>
+									<th>Type</th>
+									<th class="numeric">Amount</th>
+									<th class="numeric">Balance after transaction</th>
+								</tr>
+							</thead>
+							<tbody id="transactionRows">
+								<tr>
+									<td colspan="5" class="loading-text">Loading transactions...</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+					<p id="transactionCount" class="table-footnote"></p>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>

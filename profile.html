@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>My Profile | Bank Bank</title>
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+		<script src="js/common.js" defer></script><script src="js/profile.js" defer></script>
+	</head>
+	<body class="app-page">
+		<header class="topbar app-topbar">
+			<a class="brand" href="profile.html">Bank Bank</a>
+			<nav>
+				<a class="active" href="profile.html">Personal</a>
+				<a href="#">Business</a>
+				<a href="#">Wealth</a>
+			</nav>
+			<div class="user-menu">
+				<span id="headerUsername">Account</span>
+				<button id="logoutButton" class="text-button">Sign Out</button>
+			</div>
+		</header>
+		<div class="app-layout">
+			<aside class="sidebar">
+				<a class="side-link selected" href="profile.html">My Accounts</a>
+				<a class="side-link" href="transfer.html">Transfers</a>
+				<a class="side-link" href="#">Bill Payments</a>
+				<a class="side-link" href="#">Profile & Settings</a>
+			</aside>
+			<main class="content-area">
+				<section class="welcome-banner">
+					<p class="eyebrow">ACCOUNT OVERVIEW</p>
+					<h1>Welcome back, <span id="welcomeUsername">...</span>!</h1>
+					<p>Here is your account overview.</p>
+				</section>
+				<div class="content-grid">
+					<section class="panel accounts-panel">
+						<div class="panel-heading">
+							<div>
+								<p class="eyebrow">YOUR FINANCES</p>
+								<h2>My Accounts</h2>
+							</div>
+							<span class="account-count" id="accountCount"></span>
+						</div>
+						<div class="account-table-head">
+							<span>Account</span>
+							<span>Current balance</span>
+						</div>
+						<div id="accountList" class="account-list">
+							<p class="loading-text">Loading your accounts...</p>
+						</div>
+					</section>
+					<aside class="panel quick-panel">
+						<p class="eyebrow">QUICK ACTIONS</p>
+						<h2>What would you like to do?</h2>
+						<a class="quick-action" href="transfer.html">Make a Transfer</a>
+						<a class="quick-action" href="#">Pay a Bill</a>
+						<a class="quick-action" href="#">Manage Settings</a>
+					</aside>
+				</div>
+				<section class="panel identity-panel">
+					<div>
+						<p class="eyebrow">SIGNED-IN USER</p>
+						<h2>User Identification</h2>
+					</div>
+					<dl class="identity-details">
+						<div>
+							<dt>User ID</dt>
+							<dd id="profileUserId">—</dd>
+						</div>
+						<div>
+							<dt>Username</dt>
+							<dd id="profileUsername">—</dd>
+						</div>
+						<div>
+							<dt>Account status</dt>
+							<dd id="profileStatus">—</dd>
+						</div>
+					</dl>
+				</section>
+				<p id="profileMessage" class="form-message" role="alert"></p>
+			</main>
+	  </div>
+	  <script></script>
+	</body>
+</html>

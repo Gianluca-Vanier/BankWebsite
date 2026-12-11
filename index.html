@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Sign In | Bank Bank</title>
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+		<script src="js/common.js" defer></script>
+		<script src="js/login.js" defer></script>
+	</head>
+	<body class="login-page">
+		<header class="topbar login-topbar">
+			<a class="brand" href="index.html"><span>Bank Bank</span></a>
+			<nav>
+				<a class="active" href="#">Personal</a>
+				<a href="#">Business</a>
+				<a href="#">Wealth</a>
+				<a href="#">About</a>
+			</nav>
+			<span class="top-help">Help</span>
+		</header>
+		<main class="login-main">
+			<section class="welcome-panel">
+				<p class="eyebrow">BANKING MADE SIMPLE</p>
+				<h1>Welcome to<br>Bank Bank</h1>
+				<p class="welcome-copy">Your money. Your accounts.<br>All in Bank Bank.</p>
+			</section>
+			<section class="login-card">
+				<h2>Sign In to Your Account</h2>
+				<form id="loginForm" novalidate>
+					<label for="userId">User ID</label>
+					<input id="userId" name="userId" type="text" inputmode="numeric" autocomplete="username" placeholder="Enter your user ID" required>
+					<label for="username">Username</label>
+					<input id="username" name="username" type="text" autocomplete="username" placeholder="Enter your username" required>
+					<label for="password">Password</label>
+					<div class="password-wrap">
+						<input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+						<button type="button" id="togglePassword" class="password-toggle" aria-label="Show password">◉</button>
+					</div>
+					<div class="login-options">
+						<label class="checkbox-label">
+							<input type="checkbox" id="rememberMe"> Remember me
+						</label>
+					</div>
+					<p id="loginMessage" class="form-message" role="alert" aria-live="polite"></p>
+					<button class="primary-button full-width" type="submit" id="loginButton">Sign In</button>
+				</form>
+			</section>
+		</main>
+		<footer class="footer"><span>Security & Privacy</span><span>Terms & Conditions</span><span>Accessibility</span><span class="footer-right">Your security is our priority</span></footer>
+	</body>
+</html>
