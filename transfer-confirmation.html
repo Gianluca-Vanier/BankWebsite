@@ -1,0 +1,79 @@
+<html>
+	<head>
+		<title>Transfer Confirmation | Bank Bank</title>
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+		<script src="js/common.js" defer></script><script src="js/transfer-confirmation.js" defer></script>
+	</head>
+	<body class="app-page">
+		<header class="topbar app-topbar">
+			<a class="brand" href="profile.html">Bank Bank</a>
+			<nav>
+				<a class="active" href="profile.html">Personal</a>
+				<a href="#">Business</a>
+				<a href="#">Wealth</a>
+			</nav>
+			<div class="user-menu">
+				<span id="headerUsername">Account</span>
+				<button id="logoutButton" class="text-button">Sign Out</button>
+			</div>
+		</header>
+		<div class="app-layout">
+			<aside class="sidebar">
+				<a class="side-link" href="profile.html">My Accounts</a>
+				<a class="side-link selected" href="transfer.html">Transfers</a>
+				<a class="side-link" href="#">Bill Payments</a>
+				<a class="side-link" href="#">Profile &amp; Settings</a>
+			</aside>
+			<main class="content-area">
+				<section class="welcome-banner">
+					<p class="eyebrow">TRANSFER COMPLETE</p>
+					<h1>Your transfer was successful</h1>
+					<p>You transferred <strong id="transferAmount">—</strong> on <span id="transferDate">—</span>.</p>
+				</section>
+
+				<section class="panel confirmation-code-panel">
+					<p class="eyebrow">CONFIRMATION CODE</p>
+					<strong id="confirmationCode" class="confirmation-code">—</strong>
+					<p class="muted-small">Keep this code for your records.</p>
+				</section>
+
+				<div class="confirmation-grid">
+					<section class="panel">
+						<p class="eyebrow">FROM</p>
+						<h2 id="fromType">—</h2>
+						<dl class="identity-details">
+							<div>
+								<dt>Account number</dt>
+								<dd id="fromId">—</dd>
+							</div>
+							<div>
+								<dt>Updated balance</dt>
+								<dd id="fromBalance">—</dd>
+							</div>
+						</dl>
+					</section>
+					<section class="panel">
+						<p class="eyebrow">TO</p>
+						<h2 id="toType">—</h2>
+						<dl class="identity-details">
+							<div>
+								<dt>Account number</dt>
+								<dd id="toId">—</dd>
+							</div>
+							<div>
+								<dt>Updated balance</dt>
+								<dd id="toBalance">—</dd>
+							</div>
+						</dl>
+					</section>
+				</div>
+
+				<div class="confirmation-actions">
+					<a class="primary-button link-button" href="transfer.html">Make another transfer</a>
+					<a class="secondary-button link-button" href="profile.html">Back to My Accounts</a>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>
