@@ -12,7 +12,7 @@ $(function(){
 	const requestedFrom = new URLSearchParams(window.location.search).get('from');
 	let accounts = [];
 
-	if(requestedFrom && /^\d+$/.test(requestedFrom)){
+	if(requestedFrom){
 		$('#backLink').attr('href', `account.html?accountId=${encodeURIComponent(requestedFrom)}`).text('Back to Account Details');
 	}
 
@@ -35,7 +35,8 @@ $(function(){
 					id: String(account.bank_account_id),
 					type: account.account_type,
 					currency: account.currency || profile.currency || 'CAD',
-					balance: calculateAccountHistory(data).currentBalance
+					balance: calculateAccountHistory(data).currentBalance,
+					data
 				}));
 
 			if(accounts.length < 2){
@@ -98,7 +99,7 @@ $(function(){
 	function validate(){
 		const from = findAccount(fromSelect.val());
 		const to = findAccount(toSelect.val());
-		const amountText = amountInput.val().trim().replace(/,/g, '');
+		const amountText = amountInput.val().trim();
 
 		if(!from){
 			return 'Please select the account to transfer from.';
@@ -109,7 +110,7 @@ $(function(){
 		if(from.id === to.id){
 			return 'The From and To accounts must be different.';
 		}
-		if(!/^\d+(\.\d{1,2})?$/.test(amountText)){
+		if(amountText === '' || isNaN(amountText)){
 			return 'Please enter a valid amount (for example 150 or 150.25).';
 		}
 
@@ -136,28 +137,73 @@ $(function(){
 
 		button.prop('disabled', true).text('Processing...');
 
-		$.ajax({
-			url: 'api/transfer',
-			method: 'POST',
-			contentType: 'application/json',
-			dataType: 'json',
-			data: JSON.stringify({
-				userId,
-				fromAccountId: fromSelect.val(),
-				toAccountId: toSelect.val(),
-				amount: amountInput.val().trim().replace(/,/g, '')
-			})
-		}).done(function(result){
-			sessionStorage.setItem('bankLastTransfer', JSON.stringify(result));
-			window.location.href = 'transfer-confirmation.html';
-		}).fail(function(xhr){
-			if(xhr.status === 401){
-				logout();
-				return;
-			}
-			const serverMessage = xhr.responseJSON && xhr.responseJSON.error;
-			message.text(serverMessage || 'The transfer could not be completed. Make sure the site is running with "node server.js".');
-			button.prop('disabled', false).text('Submit Transfer');
+		const from = findAccount(fromSelect.val());
+		const to = findAccount(toSelect.val());
+		const amount = Math.round(Number(amountInput.val().trim()) * 100) / 100;
+		const confirmationCode = createConfirmationCode();
+		const date = todayDate();
+
+		from.data.transactions.push({
+			transaction_id: nextTransactionId(from.data),
+			transaction_date: date,
+			transaction_type: 'withdrawal',
+			description: `Transfer to ${capitalize(to.type)} account ${to.id}`,
+			amount,
+			currency: from.currency,
+			confirmation_code: confirmationCode
 		});
+		to.data.transactions.push({
+			transaction_id: nextTransactionId(to.data),
+			transaction_date: date,
+			transaction_type: 'deposit',
+			description: `Transfer from ${capitalize(from.type)} account ${from.id}`,
+			amount,
+			currency: to.currency,
+			confirmation_code: confirmationCode
+		});
+		saveUpdatedAccount(from.data);
+		saveUpdatedAccount(to.data);
+
+		sessionStorage.setItem('bankLastTransfer', JSON.stringify({
+			confirmationCode,
+			userId,
+			date,
+			amount,
+			currency: from.currency,
+			from: { accountId: from.id, accountType: from.type, balance: calculateAccountHistory(from.data).currentBalance },
+			to: { accountId: to.id, accountType: to.type, balance: calculateAccountHistory(to.data).currentBalance }
+		}));
+		window.location.href = 'transfer-confirmation.html';
 	});
+
+	function nextTransactionId(data){
+		let highest = 0;
+		data.transactions.forEach(transaction => {
+			const number = Number(String(transaction.transaction_id).replace('TXN', ''));
+			if(number > highest){
+				highest = number;
+			}
+		});
+		return `TXN${highest + 1}`;
+	}
+
+	function createConfirmationCode(){
+		const characters = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+		let code = '';
+		for(let i = 0; i < 8; i++){
+			code += characters[Math.floor(Math.random() * characters.length)];
+		}
+		return `TRF-${code}`;
+	}
+
+	function todayDate(){
+		const now = new Date();
+		const month = String(now.getMonth() + 1).padStart(2, '0');
+		const day = String(now.getDate()).padStart(2, '0');
+		return `${now.getFullYear()}-${month}-${day}`;
+	}
+
+	function capitalize(text){
+		return text.charAt(0).toUpperCase() + text.slice(1);
+	}
 });

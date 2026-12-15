@@ -54,6 +54,8 @@ function logout(){
 	sessionStorage.removeItem('bankLoginToken');
 	sessionStorage.removeItem('bankUserId');
 	sessionStorage.removeItem('bankUsername');
+	sessionStorage.removeItem('bankUpdatedAccounts');
+	sessionStorage.removeItem('bankLastTransfer');
 	window.location.replace('index.html');
 }
 
@@ -70,7 +72,23 @@ function loadProfile(userId){
 	});
 }
 
+function getUpdatedAccounts(){
+	return JSON.parse(sessionStorage.getItem('bankUpdatedAccounts')) || {};
+}
+
+function saveUpdatedAccount(data){
+	const updated = getUpdatedAccounts();
+	updated[data.bank_account_id] = data;
+	sessionStorage.setItem('bankUpdatedAccounts', JSON.stringify(updated));
+}
+
 function loadTransactions(accountId){
+	// accounts changed by a transfer are kept in sessionStorage since the json files can't be written to
+	const updated = getUpdatedAccounts()[accountId];
+	if(updated){
+		return $.Deferred().resolve(updated).promise();
+	}
+	
 	return $.ajax({
 		url: `${DATA_FOLDER}transactions_${encodeURIComponent(accountId)}.json`,
 		method: 'GET',

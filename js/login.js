@@ -19,12 +19,12 @@ $(function(){
 		const message = $('#loginMessage');
 		message.removeClass('success-message').text('');
     
-		if(!/^\d{4,10}$/.test(userId)){
+		if(userId === '' || isNaN(userId)){
 			message.text('Please enter a valid numeric user ID.');
 			return;
 		}
-		if(!/^[A-Za-z0-9._-]{3,30}$/.test(username)){
-			message.text('Please enter a valid username.');
+		if(username === ''){
+			message.text('Please enter your username.');
 			return;
 		}
 		if(password.length === 0){

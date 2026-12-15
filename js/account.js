@@ -9,7 +9,7 @@ $(function(){
 	let allTransactions = [];
 	let currency = 'CAD';
 
-	if(!accountId || !/^\d+$/.test(accountId)){
+	if(!accountId || isNaN(accountId)){
 		window.location.replace('profile.html');
 		return;
 	}
