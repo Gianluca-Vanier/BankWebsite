@@ -1,9 +1,0 @@
-{
-  "name": "bank-website",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Bank Bank - Internet Programming project",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
